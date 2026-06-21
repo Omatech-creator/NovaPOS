@@ -1,0 +1,15 @@
+# NovaPOS dependencies (lightweight — no matplotlib/numpy)
+customtkinter>=5.2.0
+Pillow>=10.0.0
+SQLAlchemy>=2.0.0
+reportlab>=4.0.0
+openpyxl>=3.1.0
+python-barcode>=0.15.1
+qrcode>=7.4.2
+
+# Build a portable .exe (optional, dev-only):
+# pyinstaller>=6.0
+
+# Optional — camera/image barcode decoding (needs the ZBar runtime on Windows).
+# USB barcode scanners work WITHOUT this (they act as keyboards).
+# pyzbar>=0.1.9

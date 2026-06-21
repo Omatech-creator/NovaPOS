@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# Runtime data (generated next to the app — should NOT be versioned)
+database/
+exports/
+receipts/
+reports/
+backup/
+*.db
+*.db-wal
+*.db-shm
+*.db.prerestore
+
+# Generated product images
+assets/images/products/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
